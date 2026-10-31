@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "slug": "karlovarsky-knedlik-na-pare",
+  "title": "Karlovarský knedlík na páře",
+  "description": "Napařované knedlíkové koule z opečeného toustového chleba, žloutků, bylinek a sněhu z bílků.",
+  "demo": false,
+  "yield": { "amount": 6, "label": "kusy" },
+  "cookMinutes": 15,
+  "category": "Přílohy",
+  "tags": ["Česká kuchyně", "Knedlíky", "Paření", "Bezmasá"],
+  "ingredients": [
+    {
+      "items": [
+        { "id": "toustovy-chleb", "name": "toustový chléb", "quantity": { "kind": "range", "min": 250, "max": 300 }, "unit": "g", "note": "nakrájený na kostky" },
+        { "id": "mleko", "name": "mléko", "quantity": { "kind": "range", "min": 80, "max": 100 }, "unit": "ml" },
+        { "id": "maslo", "name": "máslo", "quantity": { "kind": "number", "value": 20 }, "unit": "g", "note": "rozpuštěné" },
+        { "id": "vejce", "name": "vejce", "quantity": { "kind": "number", "value": 2 }, "unit": "ks", "note": "žloutky a bílky zvlášť" },
+        { "id": "sul", "name": "sůl", "quantity": { "kind": "text", "text": "podle chuti" } },
+        { "id": "petrzelka", "name": "nasekaná petrželka", "quantity": { "kind": "number", "value": 2 }, "unit": "tbsp" }
+      ]
+    }
+  ],
+  "steps": [
+    "Kostky toustového chleba opečte nasucho na pánvi nebo v troubě dozlatova a přendejte je do mísy.",
+    "K chlebu přilijte mléko a rozpuštěné máslo. Přidejte žloutky, sůl a petrželku a zlehka promíchejte.",
+    "Z bílků ušlehejte pevný sníh a opatrně jej vmíchejte do chlebové směsi.",
+    "Vytvarujte šest koulí přibližně velikosti pěsti. Vložte je do napařovací vložky nad vroucí vodu, přiklopte a vařte v páře 15 minut."
+  ],
+  "sources": [
+    { "url": "https://www.apetitonline.cz/recept/karlovarsky-knedlik-na-pare", "author": "Martina Kojzarová · Apetit", "importedAt": "2026-10-31" }
+  ],
+  "provenance": { "kind": "facts" }
+}
