@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "slug": "bo-luc-lac-vietnamske-hovezi",
+  "title": "Bò lúc lắc – vietnamské hovězí z pánve",
+  "description": "Marinované hovězí kostky s cibulí, zeleninou a limetou. Maso se marinuje alespoň 8 hodin.",
+  "demo": false,
+  "yield": {
+    "amount": 4,
+    "label": "porce"
+  },
+  "prepMinutes": 20,
+  "cookMinutes": 10,
+  "category": "Hlavní jídla",
+  "tags": [
+    "Hovězí maso",
+    "Vietnamská kuchyně"
+  ],
+  "ingredients": [
+    {
+      "title": "Maso a marináda",
+      "items": [
+        {
+          "id": "hovezi",
+          "name": "hovězí vysoký roštěnec bez kosti",
+          "quantity": {
+            "kind": "range",
+            "min": 450,
+            "max": 570
+          },
+          "unit": "g",
+          "note": "odstraňte velké kusy tuku a nakrájejte na kostky asi 4 cm",
+          "approximate": true
+        },
+        {
+          "id": "cesnek",
+          "name": "stroužky česneku",
+          "quantity": {
+            "kind": "number",
+            "value": 3
+          },
+          "unit": "ks",
+          "note": "najemno"
+        },
+        {
+          "id": "cukr",
+          "name": "palmový nebo hnědý cukr",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "skrob",
+          "name": "kukuřičný škrob",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "pepr",
+          "name": "černý pepř",
+          "quantity": {
+            "kind": "number",
+            "value": 0.5
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "ustrycna-marinada",
+          "name": "ústřicová omáčka",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "rybi",
+          "name": "rybí omáčka",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "svetla-sojova",
+          "name": "světlá sójová omáčka",
+          "quantity": {
+            "kind": "number",
+            "value": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "olej-marinada",
+          "name": "neutrální olej",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "K dokončení a podávání",
+      "items": [
+        {
+          "id": "salat",
+          "name": "křupavý listový salát",
+          "quantity": {
+            "kind": "text",
+            "text": "podle chuti"
+          }
+        },
+        {
+          "id": "okurka",
+          "name": "střední okurka bez semínek",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "ks",
+          "note": "na plátky"
+        },
+        {
+          "id": "rajce",
+          "name": "velké rajče",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "ks",
+          "note": "na tenké půlměsíčky"
+        },
+        {
+          "id": "limeta",
+          "name": "limeta",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "ks",
+          "note": "na měsíčky"
+        },
+        {
+          "id": "olej-panev",
+          "name": "neutrální olej",
+          "quantity": {
+            "kind": "number",
+            "value": 1.5
+          },
+          "unit": "tbsp",
+          "note": "rozdělit na dvě části"
+        },
+        {
+          "id": "cibule",
+          "name": "střední cibule",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "ks",
+          "note": "na tenké klínky"
+        },
+        {
+          "id": "tmava-sojova",
+          "name": "tmavá sójová omáčka",
+          "quantity": {
+            "kind": "number",
+            "value": 0.5
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "ustrycna-dokonceni",
+          "name": "ústřicová omáčka",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "maslo",
+          "name": "nesolené máslo",
+          "quantity": {
+            "kind": "number",
+            "value": 1
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "ryze",
+          "name": "vařená rýže",
+          "quantity": {
+            "kind": "text",
+            "text": "k podávání"
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Maso promíchejte s česnekem, cukrem, škrobem, pepřem, ústřicovou, rybí a světlou sójovou omáčkou a olejem určeným do marinády. Zakryjte a nechte v lednici marinovat přes noc nebo alespoň 8 hodin.",
+    "Před opékáním připravte salát, okurku, rajče a limetu na servírovací talíř.",
+    "Wok nebo pánev rozehřejte na středně silném plameni. Přidejte dvě třetiny oleje určeného na pánev a maso asi 5 minut opékejte za občasného obracení ze všech stran. Přendejte ho do misky.",
+    "Do pánve přidejte cibuli a zbylý olej. Opékejte 2–3 minuty; pokud pánev vysychá, přilijte trochu vody a uvolněte přípečky.",
+    "Vraťte maso do pánve, přidejte tmavou sójovou a ústřicovou omáčku a máslo. Promíchejte, aby omáčka obalila maso i cibuli. Podávejte na připravené zelenině s limetou a vařenou rýží."
+  ],
+  "sources": [
+    {
+      "url": "https://thewoksoflife.com/shaking-beef-recipe-vietnamese-bo-luc-lac/",
+      "author": "Kaitlin Leung · The Woks of Life",
+      "importedAt": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "kind": "facts"
+  }
+}
