@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "slug": "baci-di-dama",
+  "title": "Baci di dama s lískovými oříšky",
+  "description": "Oříškové sušenky slepované hořkou čokoládou.",
+  "demo": false,
+  "yield": { "amount": 20, "label": "kusy" },
+  "cookMinutes": 12,
+  "category": "Dezerty",
+  "tags": ["Sušenky", "Italská kuchyně", "Ořechy"],
+  "ingredients": [{ "items": [
+    { "id": "orisky", "name": "pražené lískové oříšky", "quantity": { "kind": "number", "value": 150 }, "unit": "g" },
+    { "id": "mouka", "name": "hladká mouka", "quantity": { "kind": "number", "value": 250 }, "unit": "g" },
+    { "id": "maslo", "name": "studené máslo", "quantity": { "kind": "number", "value": 150 }, "unit": "g" },
+    { "id": "cukr", "name": "moučkový cukr", "quantity": { "kind": "number", "value": 150 }, "unit": "g" },
+    { "id": "sul", "name": "sůl", "quantity": { "kind": "text", "text": "špetka" } },
+    { "id": "vejce", "name": "vejce", "quantity": { "kind": "number", "value": 1 }, "unit": "ks" },
+    { "id": "cokolada", "name": "hořká čokoláda", "quantity": { "kind": "number", "value": 120 }, "unit": "g" }
+  ] }],
+  "steps": [
+    "Oříšky jemně namelte. Mouku prosejte a promněte s máslem nakrájeným na kousky na drobenku.",
+    "Vmíchejte cukr, oříšky a sůl. Přidejte vejce a směs propracujte na hladké těsto. Zabalené těsto nechte v lednici alespoň 2 hodiny.",
+    "Z těsta vytvarujte stejně velké kuličky a rozložte je s rozestupy na plech s pečicím papírem. Lehce je zploštěte do tvaru polokoulí.",
+    "Pečte při 160 °C přibližně 12 minut, až spodní strany lehce zezlátnou. Nechte úplně vychladnout.",
+    "Čokoládu rozpusťte ve vodní lázni a nechte trochu zhoustnout. Naneste ji na plochou stranu poloviny sušenek a spojte je se zbývajícími polovinami."
+  ],
+  "sources": [{ "url": "https://www.apetitonline.cz/jak-na/baci-di-dama-italske-susenky-recept", "author": "lucie.allanova · Apetit Online", "importedAt": "2027-01-01" }],
+  "provenance": { "kind": "facts" }
+}

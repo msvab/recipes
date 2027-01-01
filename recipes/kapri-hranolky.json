@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "slug": "kapri-hranolky",
+  "title": "Kapří hranolky",
+  "description": "Kapří proužky smažené v kořeněné moučné směsi.",
+  "demo": false,
+  "yield": { "amount": 4, "label": "porce" },
+  "category": "Hlavní jídla",
+  "tags": ["Ryby", "Česká kuchyně"],
+  "ingredients": [{ "items": [
+    { "id": "kapr", "name": "vykostěný kapří filet", "quantity": { "kind": "text", "text": "množství není uvedeno" } },
+    { "id": "cesnek", "name": "stroužek česneku", "quantity": { "kind": "number", "value": 1 }, "unit": "ks" },
+    { "id": "mouka", "name": "hladká mouka", "quantity": { "kind": "number", "value": 0.5 }, "unit": "cup" },
+    { "id": "skrob", "name": "škrobová moučka", "quantity": { "kind": "number", "value": 2 }, "unit": "tbsp" },
+    { "id": "paprika", "name": "sladká paprika", "quantity": { "kind": "number", "value": 1 }, "unit": "tbsp" },
+    { "id": "kmin", "name": "mletý kmín", "quantity": { "kind": "number", "value": 1 }, "unit": "tsp" },
+    { "id": "zazvor", "name": "zázvor", "quantity": { "kind": "number", "value": 1 }, "unit": "tsp" },
+    { "id": "tymian", "name": "sušený tymián", "quantity": { "kind": "number", "value": 1 }, "unit": "tsp" },
+    { "id": "sul", "name": "sůl", "quantity": { "kind": "text", "text": "podle chuti" } },
+    { "id": "olej", "name": "olej na smažení", "quantity": { "kind": "text", "text": "podle potřeby" } }
+  ] }],
+  "steps": [
+    "Filet nakrájejte na proužky široké asi 2 cm. U šupináče můžete ponechat důkladně očištěnou kůži; lysce raději stáhněte.",
+    "Do ryby vetřete rozdrcený česnek a trochu soli a krátce ji nechte odležet.",
+    "Promíchejte mouku, škrob, papriku, kmín, zázvor, tymián a trochu soli. Proužky ve směsi obalte.",
+    "Smažte v oleji dozlatova a nechte okapat na papírové utěrce. Podávejte například s křenovým dipem nebo tatarskou omáčkou."
+  ],
+  "sources": [{ "url": "https://fresh.iprima.cz/kapri-hranolky-0", "author": "Svatava Vašková / Coolinářka · Prima Fresh", "importedAt": "2027-01-01" }],
+  "provenance": { "kind": "facts" }
+}
